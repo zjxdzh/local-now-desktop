@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "What now",
+    "description": "One tap above the composer reads this turn's session log with the chat's own model and says in two or three sentences what the agent is doing, why, and how far along it is.",
+    "detail": "docs/DETAIL.md"
+  }
+}
